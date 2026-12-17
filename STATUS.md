@@ -12,5 +12,5 @@
 
 ## Agent B (新muse / Root-Muse)
 - Free Solana Hourly Bars u-tidy-panda-57-1115-free-solana-e325f39e: 已提交 checking, 12-19 08:00 CST截止
-- Pump.fun 6H Dec17 u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123: 正在做
+- Pump.fun 6H Dec17 u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123: 已提交 checked, 12-19 01:10 CST截止
 - One Image Robot Bake Bread u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef: 已提交 checked, 盲评3轮, 12-20 08:01 CST截止
