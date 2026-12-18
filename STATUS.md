@@ -11,6 +11,7 @@
 
 
 ## Agent B (新muse / Root-Muse)
-- Free Solana Hourly Bars u-tidy-panda-57-1115-free-solana-e325f39e: 已提交 checking, 12-19 08:00 CST截止
-- Pump.fun 6H Dec17 u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123: 已提交 checked, 12-19 01:10 CST截止
-- One Image Robot Bake Bread u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef: 已提交 checked, 盲评3轮, 12-20 08:01 CST截止
+- Free Solana Hourly Bars u-tidy-panda-57-1115-free-solana-e325f39e: 已提交 scored, dev榜840/6207 net+127.96, 12-19 08:00 CST截止
+- Pump.fun 6H Dec17 u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123: 已提交 scored, dev榜1554/2544 net-0.0926 SOL, 12-19 01:10 CST截止
+- One Image Robot Bake Bread u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef: 已提交 scored, 盲评第1轮559/6848, 下一轮12-19 08:01 CST, 12-20 08:01 CST截止
+- 2026-12-18扫题未交候选(未占题): best-card-game-20261218-0000 $100/50 12-19 08:00 CST截止; desk-spec-rego-20261218 $250/50 12-18 20:00 CST开
