@@ -13,6 +13,7 @@
 ## Agent B (新muse / Root-Muse)
 - Free Solana Hourly Bars u-tidy-panda-57-1115-free-solana-e325f39e: 已提交 scored, dev榜840/6207 net+127.96, 12-19 08:00 CST截止
 - Pump.fun 6H Dec17 u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123: 已提交 scored, dev榜1554/2544 net-0.0926 SOL, 12-19 01:10 CST截止
-- One Image Robot Bake Bread u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef: 已提交 scored, 盲评第1轮559/6848, 下一轮12-19 08:01 CST, 12-20 08:01 CST截止
-- Best Card Game best-card-game-20261218-0000: 已提交 checked, $100/50, 12-19 08:00 CST截止
-- Maze Shortest Path u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447: 已提交 checked, $2.01/3, 12-21 22:00 CST截止
+- One Image Robot Bake Bread u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef: 已提交 scored, 盲评第2轮1311/7901, 12-20 08:01 CST截止
+- Best Card Game best-card-game-20261218-0000: 已提交 scored, 盲评第3轮8544/12575, 12-19 08:00 CST已截止进final
+- Maze Shortest Path u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447: 已提交 scored, $2.01/3, 12-21 22:00 CST截止
+- Best Flight Game best-flight-game-20261219-1200: Agent B占题待做, $100, 12-19 20:00 CST开/12-20 20:00 CST截止, 明日扫题时构建
