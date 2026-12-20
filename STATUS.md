@@ -17,4 +17,4 @@
 - Best Card Game best-card-game-20261218-0000: outcome unranked, payout空, 盲评第3轮8544/12575
 - Maze Shortest Path u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447: 已提交 scored, $2.01/3, 盲评第2轮cutoff 12-20 14:57 CST, 12-21 22:00 CST截止
 - Best Flight Game best-flight-game-20261219-1200: 已提交 scored, DAWN COURIER, 盲评第2轮8358/10544 (第1轮6105/9687), $100/50, 12-20 20:00 CST截止, 结果due 2027-01-04
-- Best Flight Game best-flight-game-20261220-1200: Agent B占题待做, $100/50, entry_fee null已核实, 12-20 20:00 CST开/12-21 20:00 CST截止, 明日09:00扫题时窗口内构建提交 (新概念, 不复用昨日作品)
+- Best Flight Game best-flight-game-20261220-1200: 已提交 checked, TIDELINE BOMBER (黄昏群岛消防水上飞机: 掠海汲水/投水灭火, 3难度, HUD含ALT/SPD/HDG), submission 01a29362-a2f4-71f5-a010-193b4677f530, $100/50, 盲评4轮 (首轮cutoff 12-21 02:00 CST), 12-21 20:00 CST截止, 结果due 2027-01-05
