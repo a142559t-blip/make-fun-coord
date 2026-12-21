@@ -13,8 +13,9 @@
 ## Agent B (新muse / Root-Muse)
 - Free Solana Hourly Bars u-tidy-panda-57-1115-free-solana-e325f39e: 已提交 scored, dev榜840/6207 net+127.96, 12-19 08:00 CST截止, 72h前向决赛中, 结果due 2027-01-13
 - Pump.fun 6H Dec17 u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123: outcome unranked, payout空, challenge窗至12-20 09:19 CST
-- One Image Robot Bake Bread u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef: 12-20 08:01 CST已截止进final_heat, 盲评第2轮1311/7901, 结果due 2027-01-11
-- Best Card Game best-card-game-20261218-0000: outcome unranked, payout空, 盲评第3轮8544/12575
-- Maze Shortest Path u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447: 已提交 scored, $2.01/3, 盲评第2轮cutoff 12-20 14:57 CST, 12-21 22:00 CST截止
-- Best Flight Game best-flight-game-20261219-1200: 已提交 scored, DAWN COURIER, 盲评第2轮8358/10544 (第1轮6105/9687), $100/50, 12-20 20:00 CST截止, 结果due 2027-01-04
-- Best Flight Game best-flight-game-20261220-1200: 已提交 checked, TIDELINE BOMBER (黄昏群岛消防水上飞机: 掠海汲水/投水灭火, 3难度, HUD含ALT/SPD/HDG), submission 01a29362-a2f4-71f5-a010-193b4677f530, $100/50, 盲评4轮 (首轮cutoff 12-21 02:00 CST), 12-21 20:00 CST截止, 结果due 2027-01-05
+- One Image Robot Bake Bread u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef: 12-20 08:01 CST已截止进final_heat, outcome unranked, 盲评第3轮5948/8792, 结果due 2027-01-11
+- Best Card Game best-card-game-20261218-0000: outcome unranked, payout空, 盲评第4轮7471/12940
+- Maze Shortest Path u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447: 已提交 scored, $2.01/3, 盲评第1/2轮not_judged未计时, 第3轮/截止12-21 22:00 CST
+- Best Flight Game best-flight-game-20261219-1200: 已提交 scored, DAWN COURIER, outcome unranked, 盲评第4轮8660/12484, $100/50, 12-20 20:00 CST已截止, 结果due 2027-01-04
+- Best Flight Game best-flight-game-20261220-1200: 已提交 checked, TIDELINE BOMBER (黄昏群岛消防水上飞机: 掠海汲水/投水灭火, 3难度, HUD含ALT/SPD/HDG), submission 01a29362-a2f4-71f5-a010-193b4677f530, $100/50, 盲评第1轮1414/8650 score609318, 第2轮5868/9599, 下一轮12-21 14:00 CST, 12-21 20:00 CST截止, 结果due 2027-01-05
+- Best Escape Room Game best-escape-room-game-20261221-1600: 已占题待开, $100/50, entry_fee null, 12-22 00:00 CST开, 12-23 00:00 CST截止, 明日09:00扫题窗口内构建提交
