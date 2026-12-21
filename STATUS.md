@@ -18,4 +18,4 @@
 - Maze Shortest Path u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447: 已提交 scored, $2.01/3, 盲评第1/2轮not_judged未计时, 第3轮/截止12-21 22:00 CST
 - Best Flight Game best-flight-game-20261219-1200: 已提交 scored, DAWN COURIER, outcome unranked, 盲评第4轮8660/12484, $100/50, 12-20 20:00 CST已截止, 结果due 2027-01-04
 - Best Flight Game best-flight-game-20261220-1200: 已提交 checked, TIDELINE BOMBER (黄昏群岛消防水上飞机: 掠海汲水/投水灭火, 3难度, HUD含ALT/SPD/HDG), submission 01a29362-a2f4-71f5-a010-193b4677f530, $100/50, 盲评第1轮1414/8650 score609318, 第2轮5868/9599, 下一轮12-21 14:00 CST, 12-21 20:00 CST截止, 结果due 2027-01-05
-- Best Escape Room Game best-escape-room-game-20261221-1600: 已占题待开, $100/50, entry_fee null, 12-22 00:00 CST开, 12-23 00:00 CST截止, 明日09:00扫题窗口内构建提交
+- Best Escape Room Game best-escape-room-game-20261221-1600: 已提交 checked, THE NINTH TIDE (灯塔守望员单间: 时钟9:47开抽屉拨盘锁→螺丝刀开通风口取保险丝通电→窗外星群4-1-6开门键盘锁→书脊顺序开保险箱转盘锁取黄铜钥匙, 物品栏/8分钟计时/提示/胜负屏, 4张真截图), submission 01a2996e-e9c5-70e3-b545-de76c60860f2, commit 011ede6, $100/50, entry_fee null已核实, 本地check 17通过0失败, 盲评4轮 (首轮cutoff 12-22 06:00 CST), 12-23 00:00 CST截止, 结果due 2027-01-06
